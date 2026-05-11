@@ -1,0 +1,1 @@
+security.provider.1=io.github.ievgenk.smartcardio.tcp.provider.TcpSmartCardProvider

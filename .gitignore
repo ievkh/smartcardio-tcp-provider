@@ -1,0 +1,9 @@
+build/
+bin/
+out/
+*.class
+*.jar
+.idea/
+.vscode/
+*.iml
+.DS_Store
